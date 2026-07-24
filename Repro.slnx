@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="readme.md" />
+    <File Path="BlazorMain.cs" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="Net11Threads/Net11Threads.csproj" />
+  <Project Path="Net11NoThreads/Net11NoThreads.csproj" />
+  <Project Path="Net10Threads/Net10Threads.csproj" />
+</Solution>
